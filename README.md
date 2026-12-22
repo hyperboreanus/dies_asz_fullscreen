@@ -1,3 +1,4 @@
+# This was made with Claude (AI), tested by myself.
 # Malie display patcher
 
 A small Windows patcher that writes the changes from `malie_patch.dll` directly
